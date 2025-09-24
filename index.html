@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GastroCare — Acid Reflux Symptoms</title>
+  <meta name="description" content="Learn about Acid Reflux: symptoms, triggers, diagnosis and treatment with GastroCare.">
+  <!-- Google Fonts: Poppins and Open Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header with logo -->
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="header__logo"><img src="images/logo.png" alt="GastroCare logo" /></a>
+      <nav class="header__nav">
+        <a href="index.html" class="header__navlink">Symptoms</a>
+        <a href="treatments.html" class="header__navlink">Treatments</a>
+        <a href="about.html" class="header__navlink">About</a>
+        <a href="faq.html" class="header__navlink">FAQ</a>
+        <a href="contact.html" class="header__navlink">Contact</a>
+        <a href="contact.html" class="header__button">Book Appointment</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main title and banner -->
+  <section class="main-title-section">
+    <div class="container">
+      <img src="images/logo.png" alt="GastroCare logo" class="main-logo" />
+      <h1 class="main-title">Acid Reflux: Understanding and Relief</h1>
+      <p class="main-subtitle">Everything you need to know about the signs, causes, and steps to relief.</p>
+    </div>
+  </section>
+
+  <!-- Symptoms Cards Grid -->
+  <section class="symptoms-section">
+    <div class="container">
+      <h2 class="symptoms-section__title">Common Symptoms</h2>
+      <div class="symptoms-grid">
+        <!-- Card 1 -->
+        <article class="symptoms-card">
+          <div class="symptoms-card__icon"><img src="images/heart.png" alt="Heartburn" /></div>
+          <h3 class="symptoms-card__title">Heartburn</h3>
+          <p class="symptoms-card__desc">A burning sensation in the chest, rising from stomach up to throat.</p>
+          <button class="symptoms-card__btn" data-target="heartburn-detail">Learn More</button>
+        </article>
+        <!-- Card 2 -->
+        <article class="symptoms-card">
+          <div class="symptoms-card__icon"><img src="images/chest.png" alt="Chest Pain" /></div>
+          <h3 class="symptoms-card__title">Chest Pain</h3>
+          <p class="symptoms-card__desc">Discomfort sometimes confused with heart problems.</p>
+          <button class="symptoms-card__btn" data-target="chestpain-detail">Learn More</button>
+        </article>
+        <!-- Card 3 -->
+        <article class="symptoms-card">
+          <div class="symptoms-card__icon"><img src="images/Globus.png" alt="Choking/Globus" /></div>
+          <h3 class="symptoms-card__title">Choking Sensation/Globus</h3>
+          <p class="symptoms-card__desc">Feeling of a lump or choke in throat.</p>
+          <button class="symptoms-card__btn" data-target="globus-detail">Learn More</button>
+        </article>
+        <!-- Card 4 -->
+        <article class="symptoms-card">
+          <div class="symptoms-card__icon"><img src="images/define-taste.png" alt="Bitter Taste" /></div>
+          <h3 class="symptoms-card__title">Bitter or Sour Taste</h3>
+          <p class="symptoms-card__desc">Unpleasant taste of acid or food at back of throat.</p>
+          <button class="symptoms-card__btn" data-target="bitter-detail">Learn More</button>
+        </article>
+        <!-- Card 5 -->
+        <article class="symptoms-card">
+          <div class="symptoms-card__icon"><img src="images/dry-cough.png" alt="Cough" /></div>
+          <h3 class="symptoms-card__title">Persistent Cough or Hoarseness</h3>
+          <p class="symptoms-card__desc">Acid can irritate airways and the voice box.</p>
+          <button class="symptoms-card__btn" data-target="cough-detail">Learn More</button>
+        </article>
+        <!-- Card 6 -->
+        <article class="symptoms-card">
+          <div class="symptoms-card__icon"><img src="images/tooth-decay.png" alt="Dental Erosion" /></div>
+          <h3 class="symptoms-card__title">Dental Erosion</h3>
+          <p class="symptoms-card__desc">Tooth sensitivity due to wear from acid on enamel.</p>
+          <button class="symptoms-card__btn" data-target="dental-detail">Learn More</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Symptoms Section (hidden) -->
+  <section class="details-section container" id="details-container" aria-hidden="true" style="display:none;">
+    <div class="detail-content" id="heartburn-detail">
+      <h3>About Heartburn</h3>
+      <p>This occurs when stomach acid backs up into the esophagus, causing pain or burning in the chest that can reach the throat. Typically worsens after meals, exercise, or lying down.</p>
+    </div>
+    <div class="detail-content" id="chestpain-detail">
+      <h3>About Chest Pain</h3>
+      <p>Chest pain from reflux is due to direct irritation of the esophagus. It is often mistaken for cardiac pain, but does not radiate into the arm or jaw and is usually associated with food or posture.</p>
+    </div>
+    <div class="detail-content" id="globus-detail">
+      <h3>About Choking Sensation/Globus</h3>
+      <p>The sensation of a lump or constriction in the throat is common when acid irritates the upper esophagus and throat lining.</p>
+    </div>
+    <div class="detail-content" id="bitter-detail">
+      <h3>About Bitter or Sour Taste</h3>
+      <p>Acid reflux can bring gastric contents up, resulting in a sour, bitter taste at the back of the throat or mouth, especially after bending or lying down.</p>
+    </div>
+    <div class="detail-content" id="cough-detail">
+      <h3>About Persistent Cough or Hoarseness</h3>
+      <p>Acid exposure to the airway triggers irritation, coughing, or voice changes. Chronic reflux may cause recurring respiratory symptoms.</p>
+    </div>
+    <div class="detail-content" id="dental-detail">
+      <h3>About Dental Erosion</h3>
+      <p>Repeated contact of teeth with gastric acid can erode enamel, leading to sensitivity, decay, or increased wear.</p>
+    </div>
+  </section>
+
+  <!-- Modal Structure -->
+  <div class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+    <div class="modal" tabindex="0">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      <h3 id="modal-title">Modal Title</h3>
+      <p id="modal-description">Detailed description will appear here.</p>
+    </div>
+  </div>
+
+  <!-- Triggers Table Section -->
+  <section class="table-section container">
+    <h2>What Triggers Acid Reflux?</h2>
+    <div class="triggers-table-wrap">
+      <table class="triggers-table">
+      <thead>
+        <tr>
+          <th>Factor</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Diet</td>
+          <td>Spicy, fatty, chocolate, citrus, and fried foods slow digestion and raise acid.</td>
+        </tr>
+        <tr>
+          <td>Beverages</td>
+          <td>Alcohol, soda, and caffeine relax the sphincter and increase acid production.</td>
+        </tr>
+        <tr>
+          <td>Timing</td>
+          <td>Big meals before lying down or bending over increase reflux.</td>
+        </tr>
+        <tr>
+          <td>Lifestyle</td>
+          <td>Obesity, smoking, and high stress contribute to higher risk.</td>
+        </tr>
+        <tr>
+          <td>Medication</td>
+          <td>Pain medications and some drugs may irritate or slow healing.</td>
+        </tr>
+      </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- When to See a Specialist -->
+  <section class="info-section container">
+    <div class="info-card">
+      <h2>When to See a Specialist</h2>
+      <p>If you experience reflux more than twice weekly, or when symptoms disturb sleep and daily life, consult a gastroenterologist.</p>
+      <ul>
+        <li>Esophagitis — irritation and redness in the esophagus lining</li>
+        <li>Esophageal Stricture — narrowing due to scar tissue</li>
+        <li>Barrett’s Esophagus — a precancerous change in cells</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section container">
+    <h2>Don’t let heartburn control your life.</h2>
+    <p>If you struggle with persistent acid reflux, schedule an appointment with our gastroenterology experts today.</p>
+    <a href="contact.html" class="cta-btn">Book Appointment</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <img src="images/logo.png" alt="GastroCare logo" style="height:40px;">
+        <p>&copy; 2025 GastroCare Designed by KavipriyaShrirays. All rights reserved.</p>
+      </div>
+      <div class="footer__col">
+        <nav class="footer__nav">
+          <a href="index.html">Symptoms</a>
+          <a href="treatments.html">Treatments</a>
+          <a href="about.html">About</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <p>Contact: <a href="tel:+15551234567">+1-555-123-4567</a></p>
+        <div class="footer__social">
+          <a href="#">FB</a>
+          <a href="#">TW</a>
+          <a href="#">IG</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Hide old detail contents
+    document.getElementById('details-container').style.display = 'none';
+    // DOM references
+    const modalOverlay = document.querySelector('.modal-overlay');
+    const modal = modalOverlay.querySelector('.modal');
+    const modalTitle = modal.querySelector('#modal-title');
+    const modalDesc = modal.querySelector('#modal-description');
+    const closeModalBtn = modal.querySelector('.modal-close-btn');
+    // Map details content
+    const detailsMap = {
+      'heartburn-detail': {
+        title: 'About Heartburn',
+        description: 'This occurs when stomach acid backs up into the esophagus, causing pain or burning in the chest that can reach the throat. Typically worsens after meals, exercise, or lying down.'
+      },
+      'chestpain-detail': {
+        title: 'About Chest Pain',
+        description: 'Chest pain from reflux is due to direct irritation of the esophagus. It is often mistaken for cardiac pain, but does not radiate into the arm or jaw and is usually associated with food or posture.'
+      },
+      'globus-detail': {
+        title: 'About Choking Sensation/Globus',
+        description: 'The sensation of a lump or constriction in the throat is common when acid irritates the upper esophagus and throat lining.'
+      },
+      'bitter-detail': {
+        title: 'About Bitter or Sour Taste',
+        description: 'Acid reflux can bring gastric contents up, resulting in a sour, bitter taste at the back of the throat or mouth, especially after bending or lying down.'
+      },
+      'cough-detail': {
+        title: 'About Persistent Cough or Hoarseness',
+        description: 'Acid exposure to the airway triggers irritation, coughing, or voice changes. Chronic reflux may cause recurring respiratory symptoms.'
+      },
+      'dental-detail': {
+        title: 'About Dental Erosion',
+        description: 'Repeated contact of teeth with gastric acid can erode enamel, leading to sensitivity, decay, or increased wear.'
+      }
+    };
+    // Open modal
+    function openModal(detailId) {
+      const detail = detailsMap[detailId];
+      if (detail) {
+        modalTitle.textContent = detail.title;
+        modalDesc.textContent = detail.description;
+        modalOverlay.style.display = 'flex';
+        modal.focus();
+        document.body.style.overflow = 'hidden'; // prevent background scroll
+      }
+    }
+    // Close modal
+    function closeModal() {
+      modalOverlay.style.display = 'none';
+      document.body.style.overflow = '';
+    }
+    // Event listeners
+    document.querySelectorAll('.symptoms-card__btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        openModal(btn.getAttribute('data-target'));
+      });
+    });
+    closeModalBtn.addEventListener('click', closeModal);
+    modalOverlay.addEventListener('click', e => {
+      if (e.target === modalOverlay) {
+        closeModal();
+      }
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && modalOverlay.style.display === 'flex') {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
